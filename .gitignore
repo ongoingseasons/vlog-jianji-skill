@@ -1,0 +1,7 @@
+__pycache__/
+_work/
+fonts/
+*.mp4
+*.zip
+!vlog-jianji-skill.zip
+.DS_Store
