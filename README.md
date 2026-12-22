@@ -19,7 +19,7 @@
 
 ## 安装
 
-先点开上面文件列表里的 [`vlog-jianji-skill.zip`](vlog-jianji-skill.zip)，按右侧的下载按钮。不要用绿色的 Code 按钮下载，那是整个仓库，直接传上去装不了。
+先点这里下载：[`vlog-jianji-skill.zip`](https://github.com/ongoingseasons/vlog-jianji-skill/releases/latest/download/vlog-jianji-skill.zip)。所有版本在 [Releases](https://github.com/ongoingseasons/vlog-jianji-skill/releases) 页，点开文件列表里的同名 ZIP 也能下载。不要用绿色的 Code 按钮，也不要下 Source code，那是整个仓库，直接传上去装不了。
 
 你的 AI 工具要能看图，还要能在电脑或云端运行命令。这套流程目前只在 Claude 上用过，其他支持 skill 的工具理论上也能用，没有测试。
 
